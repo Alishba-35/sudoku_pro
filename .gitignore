@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Database (if you don't want to upload the actual database file)
+*.db
+sudoku_elite.db
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
